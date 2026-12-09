@@ -1,4 +1,4 @@
-# LAND CONSUMPTION BRAZIL
+# LAND-CONSUMPTION-BR
 
 **Is urban land growing faster than population?** SDG indicator 11.3.1, the ratio of land consumption rate to population growth rate, for every Brazilian municipality in 1991–2000, 2000–2010 and 2010–2022, from the MapBiomas urbanized area and the IBGE censuses.
 
@@ -75,9 +75,9 @@ pytest                                     # unit tests
 | Key | Purpose |
 |---|---|
 | `sources_dir` | Shared raw-data catalog. Reads `mapbiomas/estatisticas_cobertura/colecao_11/t0/` (the MapBiomas statistics zip), `ibge/tabelas_comparabilidade/t1/comparabilidade_2022.parquet`, `ibge/malha_municipal/2024/t1/municipios.gpkg` and `jrc/ghs_ucdb/R2024A/t0/`; saves the SIDRA download under `ibge/censo/populacao_municipal_sidra/t0/` |
-| `outputs_dir` | Outputs go to `outputs_dir/land-consumption-brazil/{tables,figures}` |
+| `outputs_dir` | Outputs go to `outputs_dir/land-consumption-br/{tables,figures}` |
 
-## Outputs (`outputs_dir/land-consumption-brazil`)
+## Outputs (`outputs_dir/land-consumption-br`)
 
 | File | Content |
 |---|---|

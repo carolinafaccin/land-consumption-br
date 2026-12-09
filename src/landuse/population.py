@@ -13,7 +13,7 @@ import requests
 from .config import SIDRA
 
 API = "https://apisidra.ibge.gov.br/values"
-HEADERS = {"User-Agent": "land-consumption-brazil/0.1 (github.com/carolinafaccin/land-consumption-brazil)"}
+HEADERS = {"User-Agent": "land-consumption-br/0.1 (github.com/carolinafaccin/land-consumption-br)"}
 # file name -> SIDRA query (all municipalities, totals of sex, household situation and age group)
 QUERIES = {
     "sidra_tabela_200_1991-2010_brasil.json": ("200", "1991|2000|2010", "/t/200/n6/all/v/93/p/1991,2000,2010/c2/0/c1/0/c58/0"),

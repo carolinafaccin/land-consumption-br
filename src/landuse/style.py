@@ -7,7 +7,7 @@ from .config import ROOT
 SOURCE = "Source: MapBiomas Collection 11 (urbanized area); IBGE censuses 1991-2022 (SIDRA). Own calculations."
 SOURCE_UCDB = ("Source: MapBiomas Collection 11; IBGE censuses (SIDRA); GHS-UCDB R2024A (European Commission, JRC). "
                "Own calculations.")
-REPO = "github.com/carolinafaccin/land-consumption-brazil"
+REPO = "github.com/carolinafaccin/land-consumption-br"
 
 
 def setup():

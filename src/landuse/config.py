@@ -1,14 +1,14 @@
 """Paths, read from config/config.local.json (gitignored), like the other repositories.
 
 - sources_dir   shared raw-data catalog (read; the IBGE population download is saved here under t0/)
-- outputs_dir   shared outputs: this project's go to outputs_dir/land-consumption-brazil/{tables,figures}
+- outputs_dir   shared outputs: this project's go to outputs_dir/land-consumption-br/{tables,figures}
 """
 import json
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-PROJECT = "land-consumption-brazil"
+PROJECT = "land-consumption-br"
 
 CENSUS_YEARS = (1991, 2000, 2010, 2022)
 PERIODS = ((1991, 2000), (2000, 2010), (2010, 2022))
