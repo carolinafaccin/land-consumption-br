@@ -1,0 +1,4 @@
+{
+  "sources_dir": "/path/to/sources",
+  "outputs_dir": "/path/to/outputs"
+}
