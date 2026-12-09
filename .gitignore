@@ -226,3 +226,9 @@ CLAUDE.local.md
 
 # Data manifest of the local sync tool (names private folders)
 config/dados.json
+
+# Font files stay installed on the system, never in the repository
+*.ttf
+*.otf
+*.woff
+*.woff2

@@ -106,7 +106,6 @@ src/landuse/
   style.py             figure style: source line and repository name
   brand.py             visual identity (colors, palettes, Source Code Pro, layout); vendored, do not edit here
 tests/                 synthetic unit tests
-assets/fonts/          Source Code Pro (SIL OFL)
 ```
 
 ## Data and credits
