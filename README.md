@@ -50,6 +50,8 @@ flowchart LR
 4. **Indicator.** LCR, PGR and their ratio per unit, with the period lengths between census reference dates (9.0, 10.0 and 12.0 years; they cancel out in the ratio). Group values (Brazil, size classes) are computed from summed areas and populations, not averaged.
 5. **Comparison with the GHS-UCDB.** The UCDB gives LCR, PGR and their ratio for each urban centre within its 2025 boundary, from the GHSL built-up surface and population grids, for 2000–2010 and 2010–2020. Each centre is matched to the municipalities it covers (those holding at least 5% of the centre's area, or with at least 20% of their own area inside it), and the ratio of their comparable units is recomputed as a group. The UCDB land consumption rate is linear, `(BU_t2 − BU_t1) / BU_t1 / n`, so it is converted to the log form, `ln(1 + LCR·n) / n`, before the ratio; the published value is kept in the table. The 2010–2022 period is compared with the UCDB 2010–2020 epoch.
 
+The choices behind the method, with the alternatives considered, are in [`decisions/`](decisions/).
+
 ## Caveats
 
 - **Declining population.** When the population falls, PGR is negative and the ratio is negative, which does not mean "efficient". These units are a class of their own ("population fell, urban area grew") and are left out of ratio averages. When PGR is close to zero the ratio explodes (values in the hundreds); the classes and the group values are more robust than the individual ratio.
