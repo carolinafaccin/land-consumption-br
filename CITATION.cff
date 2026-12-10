@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "land-consumption-br: SDG 11.3.1 for every Brazilian municipality, 1991–2022"
+authors:
+  - family-names: Faccin
+    given-names: Carolina
+repository-code: "https://github.com/carolinafaccin/land-consumption-br"
+license: GPL-3.0
